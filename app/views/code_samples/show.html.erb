@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @code_sample %>
+
+<div>
+  <%= link_to "Edit this code sample", edit_code_sample_path(@code_sample) %> |
+  <%= link_to "Back to code samples", code_samples_path %>
+
+  <%= button_to "Destroy this code sample", @code_sample, method: :delete %>
+</div>

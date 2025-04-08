@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Code samples" %>
+
+<h1>Code samples</h1>
+
+<div id="code_samples">
+  <% @code_samples.each do |code_sample| %>
+    <%= render code_sample %>
+    <p>
+      <%= link_to "Show this code sample", code_sample %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New code sample", new_code_sample_path %>

@@ -1,0 +1,12 @@
+<% content_for :title, "Editing code sample" %>
+
+<h1>Editing code sample</h1>
+
+<%= render "form", code_sample: @code_sample %>
+
+<br>
+
+<div>
+  <%= link_to "Show this code sample", @code_sample %> |
+  <%= link_to "Back to code samples", code_samples_path %>
+</div>
